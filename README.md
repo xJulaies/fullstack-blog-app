@@ -2,7 +2,7 @@
 
 Ein modernes Fullstack-Blog-System mit Authentifizierung, REST-API und responsivem Frontend. Nutzer können Beiträge erstellen, kommentieren und öffentliche Profile aufrufen. Das Backend nutzt eine validierte API-Struktur mit Ownership-Checks und sauber getrennten Routen für Posts, Kommentare und User-Content.
 
-## Was das Projekt erfüllt
+## features
 
 - Öffentliche Feed-Ansicht für alle Posts
 - Detailseiten für einzelne Posts
